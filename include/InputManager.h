@@ -1,0 +1,8 @@
+//
+// Created by peter on 12/3/25.
+//
+
+#ifndef LEXAENGINE_INPUTMANAGER_H
+#define LEXAENGINE_INPUTMANAGER_H
+
+#endif //LEXAENGINE_INPUTMANAGER_H

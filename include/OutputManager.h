@@ -1,0 +1,8 @@
+//
+// Created by peter on 12/3/25.
+//
+
+#ifndef LEXAENGINE_OUTPUTMANAGER_H
+#define LEXAENGINE_OUTPUTMANAGER_H
+
+#endif //LEXAENGINE_OUTPUTMANAGER_H
